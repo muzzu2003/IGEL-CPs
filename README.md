@@ -25,7 +25,7 @@ I enjoy learning new technologies and building practical projects to improve my 
 ### 🚀 Projects
 
 - **AI Fitness Planner Agent** – Python-based AI fitness and nutrition planning project.
-- **SOC Log Monitoring System** – Coming Soon.
+- **SOC Log Monitoring System** –
 
 ### 📚 Currently Learning
 
@@ -41,7 +41,7 @@ To build a career in Cybersecurity and IT Infrastructure, continuously improving
 ### 📫 Connect With Me
 
 - GitHub: [@muzzu2003](https://github.com/muzzu2003)
-- LinkedIn: Add your LinkedIn profile URL here.
+- LinkedIn: .
 
 ---
 
